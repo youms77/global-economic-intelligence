@@ -6,41 +6,42 @@
     "en": "Global Economic Intelligence"
   },
   "summary": {
-    "fr": "L'économie mondiale pays par pays : croissance, IA, commerce, dette, emploi, climat.",
+    "fr": "Tableau de bord de l'économie mondiale par pays : croissance, commerce, dette, emploi, population et climat.",
     "en": "The world economy country by country: growth, AI, trade, debt, work and climate."
   },
   "description": {
     "fr": [
-      "Comment l'économie mondiale évolue-t-elle, pays par pays ? Ce tableau de bord couvre la croissance, l'intelligence artificielle, le commerce et l'investissement, la dette et les réserves, les prix et la monnaie, l'emploi, la pauvreté et les inégalités, la population et la santé, l'énergie et le climat.",
-      "Il permet de consulter le profil d'un pays et de comparer des pays, avec une page consacrée aux données et à la méthode."
+      "Ce tableau de bord présente l'économie mondiale par pays et par groupe de pays. Une chaîne de traitement en R prépare les indicateurs, affichés sous forme de cartes, de classements et de profils.",
+      "L'interface est disponible en français et en anglais. Une page décrit les données et la méthode."
     ],
     "en": [
       "How is the world economy changing, country by country? This dashboard covers growth, artificial intelligence, trade and investment, debt and reserves, prices and money, employment, poverty and inequality, population and health, energy and climate.",
       "Readers can open a country profile and compare countries, and a page documents the data and the method."
     ]
   },
-  "methods": [
-    "Data pipeline",
-    "Economic indicators"
-  ],
-  "tools": [
-    "R",
-    "JavaScript"
-  ],
+  "features": {
+    "fr": [
+      "Croissance et intelligence artificielle",
+      "Commerce et investissement",
+      "Dette et réserves",
+      "Prix et monnaie",
+      "Emploi, pauvreté et inégalités",
+      "Population et santé",
+      "Énergie et climat",
+      "Profil d'un pays et comparaison entre pays"
+    ]
+  },
+  "methods": ["Data pipeline", "Economic indicators"],
+  "tools": ["R", "JavaScript"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur unique.",
     "en": "Sole author."
   },
   "languages": {
     "report": [],
-    "app": [
-      "fr",
-      "en"
-    ]
+    "app": ["fr", "en"]
   },
   "links": {
     "repo": "https://github.com/youms77/global-economic-intelligence",
