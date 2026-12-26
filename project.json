@@ -1,0 +1,52 @@
+{
+  "id": "global-economic-intelligence",
+  "type": "club-session",
+  "title": {
+    "fr": "Global Economic Intelligence",
+    "en": "Global Economic Intelligence"
+  },
+  "summary": {
+    "fr": "Tableau de bord d'intelligence économique : IA, travail, croissance, énergie et finance.",
+    "en": "Economic intelligence dashboard covering AI, work, growth, energy and finance."
+  },
+  "description": {
+    "fr": [
+      "Comment l'économie mondiale évolue-t-elle à l'ère de l'intelligence artificielle ? Ce tableau de bord rassemble des données publiques sur l'intelligence artificielle, le marché du travail, la croissance, l'énergie et la finance.",
+      "Il sert à explorer ces thèmes ensemble, avec des données préparées à l'avance et consultables dans le navigateur."
+    ],
+    "en": [
+      "How is the world economy changing in the age of artificial intelligence? This dashboard brings together public data on artificial intelligence, the labour market, growth, energy and finance.",
+      "It lets readers explore these themes together, with data prepared in advance and browsable in the browser."
+    ]
+  },
+  "methods": [
+    "Data pipeline",
+    "Economic indicators"
+  ],
+  "tools": [
+    "R",
+    "JavaScript"
+  ],
+  "date": "2026",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Auteur unique.",
+    "en": "Sole author."
+  },
+  "languages": {
+    "report": [],
+    "app": [
+      "fr"
+    ]
+  },
+  "links": {
+    "repo": "https://github.com/youms77/global-economic-intelligence",
+    "demo": "https://youms77.github.io/global-economic-intelligence/",
+    "report_fr": null,
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
