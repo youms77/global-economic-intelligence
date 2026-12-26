@@ -2,10 +2,10 @@
 
 # Global Economic Intelligence
 
-Comment l'économie mondiale évolue-t-elle à l'ère de l'intelligence artificielle ? Ce tableau de bord rassemble des données publiques sur l'intelligence artificielle, le marché du travail, la croissance, l'énergie et la finance.
+Comment l'économie mondiale évolue-t-elle, pays par pays ? Ce tableau de bord couvre la croissance, l'intelligence artificielle, le commerce et l'investissement, la dette et les réserves, les prix et la monnaie, l'emploi, la pauvreté et les inégalités, la population et la santé, l'énergie et le climat.
 
-Il sert à explorer ces thèmes ensemble, avec des données préparées à l'avance et consultables dans le navigateur.
+Il permet de consulter le profil d'un pays et de comparer des pays, avec une page consacrée aux données et à la méthode.
 
-- [Ouvrir le tableau de bord](https://youms77.github.io/global-economic-intelligence/) (en français)
+- [Ouvrir le tableau de bord](https://youms77.github.io/global-economic-intelligence/) (en français et en anglais)
 
 Auteur : YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).
